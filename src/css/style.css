@@ -1,0 +1,41 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f4f4;
+    display: flex;
+    justify-content: center;
+    padding: 40px;
+}
+
+.container{
+    width: 100%;
+    max-width: 600px;
+    background: #fff;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+h1{
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.task-form{
+    display: flex;
+    gap: 10px;
+}
+
+#taskInput{
+    flex: 1;
+    padding: 10px;
+}
+
+#addTaskBtn{
+    padding: 10px 20px;
+    cursor: pointer;
+}

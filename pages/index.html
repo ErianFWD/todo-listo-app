@@ -7,7 +7,6 @@
 
     <link rel="stylesheet" href="../src/css/style.css">
 </head>
-
 <body>
 
     <main class="container">
@@ -16,33 +15,28 @@
 
         <section class="task-form">
 
-            <input
-                type="text"
-                id="taskInput"
-                placeholder="Escribe una tarea..."
-            >
+            <form id="taskForm">
 
-            <button id="addTaskBtn">
-                Agregar
-            </button>
+                <input
+                    type="text"
+                    id="taskInput"
+                    placeholder="Escribe una tarea..."
+                    required
+                >
 
-            
-       <section class="task-form">
+                <button
+                    type="submit"
+                    id="addTaskBtn">
+                    Agregar
+                </button>
 
-    <form id="taskForm">
+            </form>
 
-        <input
-            type="text"
-            id="taskInput"
-            placeholder="Escribe una tarea..."
-            required
-        >
+        </section>
 
-        <button type="submit" id="addTaskBtn">
-            Agregar
-        </button>
+        <section class="task-list">
 
-    </form>
+            <ul id="taskList"></ul>
 
         </section>
 
